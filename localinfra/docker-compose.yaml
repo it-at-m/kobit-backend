@@ -22,7 +22,7 @@ services:
     volumes:
       - ./postgres/keycloak:/var/lib/postgres/data
   pgadmin4:
-    image: dpage/pgadmin4:6.18
+    image: dpage/pgadmin4:6.21
     depends_on:
       - postgresql
     environment:
